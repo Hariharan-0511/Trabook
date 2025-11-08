@@ -16,7 +16,7 @@ A lightweight web project for tracking and managing books. Built with plain HTML
 ## Getting started
 
 1. Clone the repository:
-    git clone https://github.com/your-user/trabook.git
+    git clone https://github.com/Hariharan-0511/Trabook.git
 
 2. Open the project:
     - Open `index.html` directly in your browser, or
